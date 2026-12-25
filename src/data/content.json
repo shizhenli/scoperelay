@@ -6,7 +6,7 @@
   "tagline": "Freelance Client Briefs, Scope & Handoff System",
   "siteUrl": "https://scoperelay.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_6rS5tCPGL06D0Z5xjC507Q",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1896,5 +1896,7 @@
   "guides": [
     "freelance-scope-revision-pricing-guide",
     "client-handoff-milestone-workflow-guide"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
