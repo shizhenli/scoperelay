@@ -1,0 +1,1900 @@
+{
+  "slug": "scoperelay",
+  "siteId": "G18-scoperelay",
+  "brandName": "ScopeRelay",
+  "designVariant": "studio-calm",
+  "tagline": "Freelance Client Briefs, Scope & Handoff System",
+  "siteUrl": "https://scoperelay.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_6rS5tCPGL06D0Z5xjC507Q",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Freelance Client Workflow Kit",
+  "productShortName": "Client Workflow Kit",
+  "serviceOnly": false,
+  "niche": "Independent freelancers managing client briefs, revisions and delivery",
+  "hero": {
+    "eyebrow": "Client briefs, revisions and handoffs for independent freelancers",
+    "titleHtml": "Quote the real work, cap the extra rounds — <em>and hand off without the last-minute scramble.</em>",
+    "lead": "ScopeRelay turns discovery, production, revision rounds and admin into a clear quote, a change-order number and a milestone schedule you can send before kickoff. Start with the free calculators, then run the whole client workflow from one offline workbook.",
+    "primaryCta": "Try the free project quote calculator",
+    "secondaryCta": "Get the $19 workflow kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for solo freelancers and small studios",
+      "Workbook works offline"
+    ],
+    "chip": "For designers, writers, developers and consultants",
+    "badgeLabel": "Sample brand project",
+    "badgeValue": "$5,922",
+    "badgeNote": "32 base hours · 2 revision rounds · 30% margin",
+    "heroAlt": "A freelance desk with a client brief, a revision log, a printed quote and a handoff checklist"
+  },
+  "seo": {
+    "homeTitle": "Freelance Project Quote, Scope & Handoff Calculators | ScopeRelay",
+    "homeDescription": "Free calculators for freelancers: price revisions, admin and risk into a project quote, calculate scope-creep change orders, plan billable utilization and build a client milestone schedule — plus a $19 offline workflow kit.",
+    "proKitTitle": "ScopeRelay Freelance Client Workflow Kit — $19 Offline Scope & Handoff Pack",
+    "proKitDescription": "Keep client briefs, quotes, revision rounds, change orders and handoffs in one offline workbook. Four linked worksheets, a printable brief and scope template, a change-order form and a handoff checklist. One-time $19.",
+    "guidesTitle": "Freelance Scope, Revision Pricing & Client Handoff Guides | ScopeRelay",
+    "guidesDescription": "Practical guides for independent freelancers: quote revisions, admin and risk into projects, price change orders without friction, plan billable utilization and hand off work clients can approve."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to run a client project",
+    "title": "From “one more small tweak” to a scope both sides signed off on.",
+    "lead": "Freelance projects rarely fail in the first draft. They fail in the gaps: a brief that lives in three email threads, a quote with no revision limit, a kind yes to extra work and a final delivery that arrives without a clean handoff. ScopeRelay puts the brief, the number and the milestones in one place.",
+    "beforeTag": "Before ScopeRelay",
+    "beforeTitle": "Quoting fast, revising forever.",
+    "beforeLead": "You price the work you can see, then absorb extra rounds, admin and revisions because it feels awkward to charge for them. The brief changes by email, the kickoff slips and the last week turns into a scramble of half-approved files.",
+    "beforeItems": [
+      "Quotes based on production hours with no allowance for revisions, admin or risk.",
+      "Extra requests handled with a polite yes instead of a written change order.",
+      "Client feedback arriving in scattered emails with no single approval point.",
+      "Handoff packs assembled at the end from whatever files can be found."
+    ],
+    "afterTag": "With ScopeRelay",
+    "afterTitle": "Briefed, priced, bounded and handed off.",
+    "afterLead": "You send a structured brief, quote the real hours with revision rounds and admin included, issue a change-order fee when the scope moves and run the project against a milestone schedule with a final handoff checklist.",
+    "afterItems": [
+      "A written brief that names the goal, deliverables, exclusions and decision-maker.",
+      "A project quote that includes production, revisions, admin, risk and project costs.",
+      "A change-order calculator that turns extra work into a clear fee before it starts.",
+      "A milestone and handoff schedule that ends with files, access and approval."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Freelance Client Workflow Workbook",
+        "description": "Four linked worksheets: Brief & Scope, Quote & Revisions, Change Orders and Handoff Tracker.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Client Brief & Scope Template",
+        "description": "A structured brief with goal, audience, deliverables, exclusions, revision rounds and approval terms.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Change Order & Handoff Checklist Pack",
+        "description": "Printable change-order form and a final handoff checklist covering files, access, training and sign-off.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "CSV",
+        "title": "Project Rate & Revision Starter",
+        "description": "Editable rows for roles, hourly rates, revision rounds, admin load and common project phases.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Pro Workbook preview",
+    "title": "See the client workflow workbook before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Freelance Client Workflow Kit — built for a solo freelancer sending a quote on Tuesday and handing off files on Friday.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One client project, one source of truth.",
+    "sideLead": "No blank tabs. Enter the brief, build the quote with revisions and risk, log extra work before it starts and run the handoff from a milestone list.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a printable brief and scope template, a change-order form, a handoff checklist and an editable rate and revision starter.",
+    "imageAlt": "Illustrated preview of the ScopeRelay brief and scope, quote and revisions, change orders and handoff tracker workbook tabs",
+    "tabs": [
+      {
+        "key": "brief",
+        "label": "Brief & Scope",
+        "sheetTitle": "Brief_Scope.xlsx · Brand identity · Client A",
+        "columns": [
+          "Section",
+          "Question",
+          "Owner",
+          "Status",
+          "Notes"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Goal",
+            "What does success look like?",
+            "Client",
+            "Done",
+            "Launch by May 15"
+          ],
+          [
+            "Audience",
+            "Who needs to believe the claim?",
+            "Client",
+            "Done",
+            "B2B finance leads"
+          ],
+          [
+            "Deliverables",
+            "What is included, exactly?",
+            "Freelancer",
+            "Done",
+            "Logo, type, color, guide"
+          ],
+          [
+            "Exclusions",
+            "What is not included?",
+            "Freelancer",
+            "Open",
+            "Motion and print production"
+          ]
+        ],
+        "highlight": [
+          "4 sections",
+          "12 prompts",
+          "1 decision-maker",
+          "1 open question",
+          "Ready to send"
+        ],
+        "footer": "The brief is signed before the quote is finalized. Exclusions are written down, not remembered.",
+        "pill": "Brief ready for sign-off"
+      },
+      {
+        "key": "quote",
+        "label": "Quote & Revisions",
+        "sheetTitle": "Quote_Revisions.xlsx · Brand identity · 2 revision rounds",
+        "columns": [
+          "Phase",
+          "Hours",
+          "Rate",
+          "Load",
+          "Total"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Discovery",
+            "4",
+            "$95",
+            "0%",
+            "$380"
+          ],
+          [
+            "Concepts",
+            "18",
+            "$95",
+            "10%",
+            "$1,881"
+          ],
+          [
+            "Production",
+            "22",
+            "$95",
+            "15%",
+            "$2,404"
+          ],
+          [
+            "Revisions",
+            "6",
+            "$95",
+            "10%",
+            "$627"
+          ]
+        ],
+        "highlight": [
+          "4 phases",
+          "50 hours",
+          "$95 rate",
+          "$5,292 total",
+          "2 revision rounds"
+        ],
+        "footer": "Load covers admin, project management and risk. Revision hours are two rounds of three hours each.",
+        "pill": "$5,292 project quote"
+      },
+      {
+        "key": "change",
+        "label": "Change Orders",
+        "sheetTitle": "Change_Orders.xlsx · Q2 client requests",
+        "columns": [
+          "Request",
+          "Extra hrs",
+          "Rate",
+          "Rush",
+          "Fee"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Extra homepage banner",
+            "4",
+            "$95",
+            "20%",
+            "$491"
+          ],
+          [
+            "Third concept round",
+            "6",
+            "$95",
+            "0%",
+            "$605"
+          ],
+          [
+            "Copy edits after approval",
+            "2",
+            "$95",
+            "20%",
+            "$263"
+          ],
+          [
+            "Rush launch review",
+            "3",
+            "$95",
+            "35%",
+            "$420"
+          ]
+        ],
+        "highlight": [
+          "4 change orders",
+          "15 extra hours",
+          "$1,779 billed",
+          "$35 admin each",
+          "Signed before work"
+        ],
+        "footer": "Each fee includes labor, rush loading where applicable and a $35 admin charge. Nothing starts until the change order is approved.",
+        "pill": "$1,779 in change orders"
+      },
+      {
+        "key": "handoff",
+        "label": "Handoff Tracker",
+        "sheetTitle": "Handoff_Tracker.xlsx · Launch handoff",
+        "columns": [
+          "Milestone",
+          "Due",
+          "Deliverable",
+          "Approval",
+          "Status"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Kickoff",
+            "Apr 8",
+            "Brief sign-off",
+            "Signed",
+            "Done"
+          ],
+          [
+            "Concepts",
+            "Apr 18",
+            "Three routes",
+            "Approved",
+            "Done"
+          ],
+          [
+            "Final files",
+            "Apr 30",
+            "Source and exports",
+            "Pending",
+            "Open"
+          ],
+          [
+            "Handoff",
+            "May 2",
+            "Walkthrough and guide",
+            "Booked",
+            "Open"
+          ]
+        ],
+        "highlight": [
+          "4 milestones",
+          "5 weeks",
+          "2 approvals",
+          "2 open items",
+          "Final handoff May 2"
+        ],
+        "footer": "A milestone is not complete until the deliverable, approval and handoff asset are all present.",
+        "pill": "4 tracked milestones"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Is ScopeRelay only for designers?",
+      "a": "No. The workflow fits any independent freelancer who delivers a defined project: designers, copywriters, developers, video editors, consultants and illustrators. The brief prompts and revision rules can be renamed to match your work while keeping the same structure."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-project charges or renewals. The free web calculators stay free, and the workbook, printable templates, change-order form and rate starter are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need special software to use the workbook?",
+      "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The brief, change-order form and handoff checklist are PDFs, and the rate starter is a plain .csv. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "How many revision rounds should a project include?",
+      "a": "Two rounds is a common default for a brand or website project, with one consolidated round per deliverable. The quote calculator lets you enter the number of rounds and hours per round so the price reflects the real revision load instead of an optimistic guess."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help setting rates, revision rounds or change-order wording, email support and we will help you get the kit running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A client workflow that stops leaking hours.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding the same quote and handoff list for every client, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "ScopeRelay Freelance Client Workflow Kit",
+    "cardTitle": "Brief, quote, change orders and handoff in one offline workbook.",
+    "cardLead": "A complete client workflow kit for independent freelancers: structured brief, revision-aware quote, change-order log, milestone tracker and handoff checklist.",
+    "note": "No subscription. No per-project fees. Works offline.",
+    "features": [
+      "4-tab Freelance Client Workflow Workbook (.xlsx)",
+      "Client brief and scope template (PDF)",
+      "Change-order form and final handoff checklist (PDF)",
+      "Project rate and revision starter with editable rates (.csv)",
+      "Quote, revision, change-order and milestone formulas linked across tabs",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Workflow Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the kit does not fit your freelance workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Freelance Client Workflow Kit",
+    "heroEyebrow": "ScopeRelay Freelance Client Workflow Kit",
+    "heroTitle": "Run every client project from a brief both sides can point to.",
+    "heroLead": "Stop pricing from the happy path and absorbing extra rounds for free. Get one offline workbook that keeps the brief, quote, revision rounds, change orders and handoff milestones in sync — built for independent freelancers and small studios.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-project charges. 14-day money-back guarantee.",
+    "cta": "Get the Workflow Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a brief and scope page, a quote with revision and risk loads, a change-order log and a milestone handoff tracker.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from first call to clean handoff.",
+    "stepsLead": "Use the brief once, price with your real revision and admin load, then run the project against a milestone list so the last week is calm.",
+    "steps": [
+      {
+        "title": "Send the brief before the quote",
+        "description": "Capture the goal, audience, deliverables, exclusions, decision-maker and revision rounds in one document. The quote is built from the signed brief, not a phone call."
+      },
+      {
+        "title": "Price the real hours and load",
+        "description": "Enter discovery, production and revision hours, then apply admin and risk loads and any project costs. The quote shows the margin before you send it."
+      },
+      {
+        "title": "Log changes and hand off against milestones",
+        "description": "When the scope moves, issue a change order before the work starts. Track each milestone through approval and close with a handoff checklist of files, access and training."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 workflow kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the brief and change-order form, and reuse the structure on every new client.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators price a moment. The kit runs the client lifecycle.",
+    "compareLead": "The free web calculators stay free. The kit is for freelancers who want the brief, quote, revision log, change orders and handoff milestones in one offline file.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Client brief",
+        "Not included",
+        "Brief & Scope tab with goal, audience, deliverables, exclusions and approval owner"
+      ],
+      [
+        "Project quote",
+        "Price one project with revision, admin and risk loads",
+        "Quote & Revisions tab with phase hours, rate, load and total"
+      ],
+      [
+        "Revision limit",
+        "Estimate revision hours in one quote",
+        "Written revision rounds and a change-order trigger inside the workbook"
+      ],
+      [
+        "Change orders",
+        "Calculate a single change-order fee",
+        "Change Orders tab with request, extra hours, rush, admin and fee"
+      ],
+      [
+        "Milestones",
+        "Build a milestone schedule for one project",
+        "Handoff Tracker with due date, deliverable, approval and status"
+      ],
+      [
+        "Handoff",
+        "Not included",
+        "Printable handoff checklist covering files, access, training and sign-off"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Kit questions",
+    "faqTitle": "A few things freelancers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The brief, change-order form and handoff checklist are PDFs, and the rate starter is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I use my own rates and revision policy?",
+        "a": "Yes. Replace the example rates, phase hours, revision rounds and loads with your own. The formulas recalculate the quote, change-order fee and milestone schedule, so the kit matches the way you price and deliver work."
+      },
+      {
+        "q": "Does the kit handle projects that go over scope?",
+        "a": "Yes. The Change Orders tab turns extra hours, rush work and admin into a written fee before the work starts. The free scope-creep calculator follows the same math, including a minimum fee for small requests."
+      },
+      {
+        "q": "Is this useful for a freelancer who already has a contract?",
+        "a": "Yes. A contract says what the rules are; the workbook shows what actually happened on the project. Use the brief and revision rounds to align the contract, then track quotes, change orders and handoff milestones in one place."
+      },
+      {
+        "q": "How is the kit delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help adapting the brief or rate structure to your work, email support and we will help you get the kit running."
+      }
+    ],
+    "buyTitle": "Get the ScopeRelay Freelance Client Workflow Kit",
+    "buyLead": "Everything you need to brief a client, quote the real work, charge for changes and hand off cleanly — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab brief, quote, change-order and handoff workbook (.xlsx)",
+      "Printable client brief and scope template (PDF)",
+      "Change-order form and handoff checklist (PDF)",
+      "Rate and revision starter (.csv) plus linked formulas for quotes and milestones",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "project-quote-buffer",
+      "name": "Freelance Project Quote & Revision Buffer Calculator",
+      "navLabel": "Project Quote Calculator",
+      "navHint": "Revisions, admin and risk",
+      "cardTitle": "Freelance Project Quote & Revision Buffer Calculator",
+      "cardDescription": "Build a project quote from discovery, production and revision hours, then add admin, risk, project costs and target margin.",
+      "cardCta": "Price a project",
+      "icon": "calculator",
+      "seoTitle": "Freelance Project Quote & Revision Buffer Calculator (Free) | ScopeRelay",
+      "seoDescription": "Free freelance quote calculator: enter discovery and production hours, revision rounds, admin load, risk buffer, project costs and target margin to get a margin-safe project quote.",
+      "eyebrow": "Free project pricing tool",
+      "heroTitle": "Freelance Project Quote & Revision Buffer Calculator",
+      "heroLead": "Price the real project hours, revision rounds, admin and risk before you send the number.",
+      "metaPills": [
+        "No sign-up",
+        "Revision + risk loads",
+        "Works on mobile"
+      ],
+      "intro": "A project quote built from production hours alone leaves out the work that quietly eats a freelance week: revision rounds, project admin, waiting on feedback and the risk of a project running long. This calculator adds those loads explicitly, includes project costs and converts the result into a margin-safe quote.",
+      "formulaTitle": "How the project quote is built",
+      "formulaLead": "Discovery, production and revision hours form the base. Admin and risk loads are applied on top, then project costs and target margin produce the quote.",
+      "formulas": [
+        {
+          "label": "Base project hours",
+          "code": "Discovery + Production + (Revision rounds × Hours per revision)",
+          "note": "Revision hours are part of the project, not a favor at the end."
+        },
+        {
+          "label": "Loaded hours",
+          "code": "Base hours × (1 + Admin %) × (1 + Risk buffer %)",
+          "note": "Admin covers project management, calls, email and file organization. Risk covers the chance the project runs long."
+        },
+        {
+          "label": "Direct cost",
+          "code": "Loaded hours × Hourly rate + Project costs",
+          "note": "Project costs include stock, fonts, hosting, subcontractors or software bought for the job."
+        },
+        {
+          "label": "Margin-safe quote",
+          "code": "Direct cost ÷ (1 − Target margin % ÷ 100)",
+          "note": "A 30% margin on price means dividing by 0.70, not multiplying by 1.30."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Discovery",
+            "Enter discovery hours",
+            "5 h"
+          ],
+          [
+            "Production",
+            "Enter build or delivery hours",
+            "24 h"
+          ],
+          [
+            "Revisions",
+            "2 rounds × 1.5 h",
+            "3 h"
+          ],
+          [
+            "Base hours",
+            "5 + 24 + 3",
+            "32 h"
+          ],
+          [
+            "Admin load",
+            "32 × 12%",
+            "3.84 h"
+          ],
+          [
+            "Risk buffer",
+            "35.84 × 10%",
+            "3.58 h"
+          ],
+          [
+            "Loaded cost",
+            "39.42 h × $95 + $400",
+            "$4,145"
+          ],
+          [
+            "Quote at 30% margin",
+            "$4,145 ÷ 0.70",
+            "$5,922"
+          ]
+        ]
+      },
+      "howToTitle": "How to quote a freelance project without hiding the free work",
+      "steps": [
+        "Estimate discovery hours for calls, audits, reading the brief and shaping the approach. Do not treat this as free sales time on a paid project.",
+        "Estimate production hours for the core deliverable, using your last two similar projects as a check.",
+        "Set revision rounds and hours per round. If you usually include two rounds, price two rounds.",
+        "Add admin for project management, status updates, file organization and the extra calls that always appear.",
+        "Add a risk buffer for unclear feedback, slow approvals or a new type of client. 8–15% is a practical starting range.",
+        "Add project costs and choose a margin you can defend, then compare the quote with the client's budget before sending."
+      ],
+      "notes": [
+        {
+          "heading": "Revision rounds are a scope boundary, not a suggestion",
+          "body": "A quote that says two revision rounds is only useful if the client knows what counts as a round. One round is a consolidated set of feedback on a single deliverable, sent once. Feedback split across five emails, a call and a marked-up PDF is not a round. Write the definition into the brief and point to it when the third round appears."
+        },
+        {
+          "heading": "Admin and risk are real costs",
+          "body": "Project admin is the difference between a smooth handoff and a folder of unnamed files. Risk is the chance that a project takes longer than planned, and it is higher for new clients, unclear briefs and fixed-fee work. Putting both into the quote keeps the price honest without turning every conversation into a negotiation."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many revision rounds should a freelance quote include?",
+          "a": "Two rounds is a common default for a defined deliverable, with one consolidated feedback set per round. Short or low-budget projects can use one round; complex brand or website projects may need two or three. The important part is to write the number into the quote and price the hours."
+        },
+        {
+          "q": "What percentage should I add for admin and risk?",
+          "a": "A 10–15% admin load and an 8–15% risk buffer are practical starting ranges for solo freelancers. Use more when the brief is vague, the client has many stakeholders or the project is fixed-fee. Review the actual hours after each project and adjust."
+        },
+        {
+          "q": "Should project costs be marked up?",
+          "a": "Passing costs through at cost is simplest for large expenses like stock photography or subcontractors. For small software or asset purchases, some freelancers add a 10–20% handling margin. Whatever you choose, show the cost as a separate line so the client can see what it covers."
+        }
+      ],
+      "calc": {
+        "title": "Freelance Project Quote & Revision Buffer Calculator",
+        "subtitle": "Discovery, production, revisions, admin, risk and costs to a margin-safe quote.",
+        "kicker": "Project quote",
+        "note": "Include revision rounds and admin. A quote built on production hours alone quietly donates the rest of the week.",
+        "presets": [
+          {
+            "key": "brand-identity",
+            "label": "Brand identity",
+            "values": {
+              "discoveryHours": 5,
+              "productionHours": 24,
+              "hourlyRate": 95,
+              "revisionRounds": 2,
+              "hoursPerRevision": 1.5,
+              "adminPct": 12,
+              "riskBufferPct": 10,
+              "projectCosts": 400,
+              "targetMarginPct": 30
+            }
+          },
+          {
+            "key": "website-copy",
+            "label": "Website copy",
+            "values": {
+              "discoveryHours": 3,
+              "productionHours": 14,
+              "hourlyRate": 85,
+              "revisionRounds": 2,
+              "hoursPerRevision": 1,
+              "adminPct": 10,
+              "riskBufferPct": 8,
+              "projectCosts": 80,
+              "targetMarginPct": 25
+            }
+          },
+          {
+            "key": "illustration-pack",
+            "label": "Illustration pack",
+            "values": {
+              "discoveryHours": 2,
+              "productionHours": 16,
+              "hourlyRate": 80,
+              "revisionRounds": 3,
+              "hoursPerRevision": 1.25,
+              "adminPct": 8,
+              "riskBufferPct": 12,
+              "projectCosts": 120,
+              "targetMarginPct": 25
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "discoveryHours",
+            "label": "Discovery hours",
+            "type": "number",
+            "default": 5,
+            "min": 0,
+            "max": 200,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "productionHours",
+            "label": "Production hours",
+            "type": "number",
+            "default": 24,
+            "min": 0,
+            "max": 1000,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Hourly rate",
+            "type": "number",
+            "default": 95,
+            "min": 0,
+            "step": 5,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "revisionRounds",
+            "label": "Revision rounds",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "key": "hoursPerRevision",
+            "label": "Hours per revision round",
+            "type": "number",
+            "default": 1.5,
+            "min": 0,
+            "max": 40,
+            "step": 0.25,
+            "unit": "h"
+          },
+          {
+            "key": "adminPct",
+            "label": "Admin load",
+            "type": "range",
+            "default": 12,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "riskBufferPct",
+            "label": "Risk buffer",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "projectCosts",
+            "label": "Project costs",
+            "type": "number",
+            "default": 400,
+            "min": 0,
+            "step": 10,
+            "prefix": "$"
+          },
+          {
+            "key": "targetMarginPct",
+            "label": "Target margin",
+            "type": "range",
+            "default": 30,
+            "min": 0,
+            "max": 70,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var discovery=Math.max(0,Number(v.discoveryHours));var production=Math.max(0,Number(v.productionHours));var rate=Math.max(0,Number(v.hourlyRate));var rounds=Math.max(0,Math.round(Number(v.revisionRounds)));var perRevision=Math.max(0,Number(v.hoursPerRevision));var admin=Math.max(0,Number(v.adminPct));var risk=Math.max(0,Number(v.riskBufferPct));var costs=Math.max(0,Number(v.projectCosts));var margin=Math.min(70,Math.max(0,Number(v.targetMarginPct)));var coreHours=discovery+production;var revisionHours=rounds*perRevision;var baseHours=coreHours+revisionHours;var afterAdmin=baseHours*(1+admin/100);var adminHours=afterAdmin-baseHours;var riskHours=afterAdmin*risk/100;var loadedHours=afterAdmin+riskHours;var laborCost=loadedHours*rate;var directCost=laborCost+costs;var quote=directCost/(1-margin/100);var profit=quote-directCost;var effectiveHourly=loadedHours>0?quote/loadedHours:0;return {quote:quote,loadedHours:loadedHours,directCost:directCost,profit:profit,coreHours:coreHours,revisionHours:revisionHours,adminHours:adminHours,riskHours:riskHours,laborCost:laborCost,projectCosts:costs,effectiveHourly:effectiveHourly};",
+        "results": [
+          {
+            "key": "quote",
+            "label": "Project quote",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Direct cost divided by one minus target margin"
+          },
+          {
+            "key": "loadedHours",
+            "label": "Loaded hours",
+            "format": "number",
+            "digits": 2,
+            "sub": "Discovery, production, revisions, admin and risk"
+          },
+          {
+            "key": "directCost",
+            "label": "Direct cost",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Loaded labor plus project costs"
+          },
+          {
+            "key": "profit",
+            "label": "Gross profit",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Quote minus direct cost"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "coreHours",
+            "label": "Discovery and production",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "revisionHours",
+            "label": "Revision hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "adminHours",
+            "label": "Admin load",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "riskHours",
+            "label": "Risk buffer",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "laborCost",
+            "label": "Loaded labor cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "projectCosts",
+            "label": "Project costs",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.riskBufferPct < 8",
+            "level": "info",
+            "text": "A risk buffer below 8% leaves little room for slow approvals or unclear feedback. Try 10% on fixed-fee work."
+          },
+          {
+            "when": "v.revisionRounds >= 3",
+            "level": "info",
+            "text": "Three or more revision rounds add real hours. Make sure the brief defines what counts as a round and when a change order applies."
+          },
+          {
+            "when": "v.targetMarginPct < 20",
+            "level": "warn",
+            "text": "A margin below 20% may not cover the sales time, software and accounting that sit outside the project hours."
+          },
+          {
+            "when": "m.quote > 0",
+            "level": "ok",
+            "text": "Compare the quote with the client budget before sending. If the budget is lower, reduce scope rather than quietly shrinking the margin."
+          }
+        ],
+        "copy": {
+          "title": "SCOPERELAY — PROJECT QUOTE",
+          "lines": [
+            "Hours: {discoveryHours} discovery + {productionHours} production + {revisionRounds} revision rounds at {hoursPerRevision} h",
+            "Core and revision hours: {coreHours} + {revisionHours} · admin load: {adminHours} h · risk buffer: {riskHours} h",
+            "Loaded hours: {loadedHours} at {hourlyRate}/h · labor: {laborCost} · project costs: {projectCosts}",
+            "Direct cost: {directCost} · quote at {targetMarginPct}% margin: {quote} · gross profit: {profit}"
+          ],
+          "footer": "Quote valid for 14 days. Revision rounds are one consolidated feedback set per round; new directions are change orders."
+        }
+      }
+    },
+    {
+      "slug": "scope-creep-calculator",
+      "name": "Scope Creep Change-Order Fee Calculator",
+      "navLabel": "Change-Order Calculator",
+      "navHint": "Extra work, rush and minimum fee",
+      "cardTitle": "Scope Creep Change-Order Fee Calculator",
+      "cardDescription": "Turn extra requests into a clear change-order fee with hours, rate, rush loading, admin charge and minimum fee.",
+      "cardCta": "Price a change order",
+      "icon": "receipt",
+      "seoTitle": "Scope Creep Change-Order Fee Calculator (Free) | ScopeRelay",
+      "seoDescription": "Free change-order calculator for freelancers: enter extra hours, hourly rate, rush percentage, admin fee and minimum fee to get a change-order fee and effective hourly rate.",
+      "eyebrow": "Free scope control tool",
+      "heroTitle": "Scope Creep Change-Order Fee Calculator",
+      "heroLead": "Price extra work before it starts, with a minimum fee that makes small requests worth handling.",
+      "metaPills": [
+        "No sign-up",
+        "Rush + minimum fee",
+        "Works on mobile"
+      ],
+      "intro": "The fastest way to lose a freelance margin is to say yes to extra work and price it later. A change order puts a number on the request before the work starts. This calculator adds extra hours, a rush load and an admin charge, applies a minimum fee and shows the effective hourly rate.",
+      "formulaTitle": "How the change-order fee is calculated",
+      "formulaLead": "Extra hours are priced at your rate, then rush loading and a fixed admin charge are added. The fee is raised to the minimum when the request is small.",
+      "formulas": [
+        {
+          "label": "Base extra labor",
+          "code": "Extra hours × Hourly rate",
+          "note": "Use the same rate as the project quote unless the contract says otherwise."
+        },
+        {
+          "label": "Rush loading",
+          "code": "Base extra labor × Rush % ÷ 100",
+          "note": "Rush applies when the work jumps the queue, needs weekend time or moves another deadline."
+        },
+        {
+          "label": "Subtotal",
+          "code": "Base extra labor + Rush loading + Admin fee",
+          "note": "The admin fee covers writing the change order, updating the schedule and re-opening files."
+        },
+        {
+          "label": "Change-order fee",
+          "code": "Max(Minimum fee, Subtotal)",
+          "note": "The minimum protects you from spending an hour to bill fifteen minutes."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Extra hours",
+            "Scope added by the client",
+            "4 h"
+          ],
+          [
+            "Hourly rate",
+            "Project rate",
+            "$95"
+          ],
+          [
+            "Base labor",
+            "4 × $95",
+            "$380"
+          ],
+          [
+            "Rush load",
+            "$380 × 20%",
+            "$76"
+          ],
+          [
+            "Admin fee",
+            "Fixed charge",
+            "$35"
+          ],
+          [
+            "Subtotal",
+            "$380 + $76 + $35",
+            "$491"
+          ],
+          [
+            "Minimum fee",
+            "Smallest billable change",
+            "$150"
+          ],
+          [
+            "Final fee",
+            "Max($150, $491)",
+            "$491"
+          ]
+        ]
+      },
+      "howToTitle": "How to issue a change order clients do not argue with",
+      "steps": [
+        "Write down the request in the client's words, including what changes and what stays the same.",
+        "Estimate extra hours for the work, including file changes, checks and the handoff update.",
+        "Add a rush load if the request moves another deadline or needs out-of-hours work.",
+        "Add an admin fee for the work around the work: the change-order note, schedule update and extra approval step.",
+        "Apply a minimum fee. Small requests still cost time to scope, log and invoice.",
+        "Send the change order before starting, with a clear acceptance line and the revised delivery date."
+      ],
+      "notes": [
+        {
+          "heading": "A change order is a pause, not a punishment",
+          "body": "Clients are not trying to take advantage when they ask for one more banner or a slightly different headline. They simply have a new idea. A change order gives both sides a moment to see the cost before the work begins. Projects with clear change orders often feel calmer because nobody is silently resentful about extra weekends."
+        },
+        {
+          "heading": "Set the minimum fee before you need it",
+          "body": "Small requests are expensive because they break flow, require a fresh review and create a new version to track. A minimum fee of one to two hours of your rate makes those requests worth doing and encourages clients to batch them. Put the minimum in the original agreement so it is not a surprise."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When should I charge a change order?",
+          "a": "Charge a change order when the request adds a deliverable, changes an approved direction or falls outside the revision rounds in the brief. Fixing your own error is not a change order. A good test is whether the work was described in the signed scope."
+        },
+        {
+          "q": "How much should a minimum change-order fee be?",
+          "a": "A common starting point is one to two hours of your standard rate. The fee should cover writing the change order, updating the schedule, reopening files and checking the new work. Adjust it so small requests are worth your time."
+        },
+        {
+          "q": "How do I handle a client who refuses to pay a change-order fee?",
+          "a": "Point back to the signed scope and the revision limit. Offer two paths: pause the extra request, or complete the original scope first and quote the new work separately. If the client repeatedly refuses, the project is likely underpriced and the next quote needs a larger risk buffer."
+        }
+      ],
+      "calc": {
+        "title": "Scope Creep Change-Order Fee Calculator",
+        "subtitle": "Extra hours, rush, admin and minimum to a fee you can send.",
+        "kicker": "Change order",
+        "note": "Send the change order before the work starts. Minimum fee protects small requests from becoming free admin.",
+        "presets": [
+          {
+            "key": "third-concept-round",
+            "label": "Third concept round",
+            "values": {
+              "extraHours": 8,
+              "hourlyRate": 95,
+              "rushPct": 0,
+              "adminFee": 35,
+              "minimumFee": 250
+            }
+          },
+          {
+            "key": "small-extra-round",
+            "label": "Small extra request",
+            "values": {
+              "extraHours": 1.5,
+              "hourlyRate": 95,
+              "rushPct": 0,
+              "adminFee": 35,
+              "minimumFee": 250
+            }
+          },
+          {
+            "key": "rush-launch-fix",
+            "label": "Rush launch fix",
+            "values": {
+              "extraHours": 2,
+              "hourlyRate": 110,
+              "rushPct": 35,
+              "adminFee": 50,
+              "minimumFee": 200
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "extraHours",
+            "label": "Extra hours",
+            "type": "number",
+            "default": 4,
+            "min": 0,
+            "max": 500,
+            "step": 0.25,
+            "unit": "h"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Hourly rate",
+            "type": "number",
+            "default": 95,
+            "min": 0,
+            "step": 5,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "rushPct",
+            "label": "Rush loading",
+            "type": "range",
+            "default": 20,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "adminFee",
+            "label": "Admin fee",
+            "type": "number",
+            "default": 35,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "minimumFee",
+            "label": "Minimum fee",
+            "type": "number",
+            "default": 150,
+            "min": 0,
+            "step": 10,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var hours=Math.max(0,Number(v.extraHours));var rate=Math.max(0,Number(v.hourlyRate));var rush=Math.max(0,Number(v.rushPct));var admin=Math.max(0,Number(v.adminFee));var minimum=Math.max(0,Number(v.minimumFee));var baseLabor=hours*rate;var rushFee=baseLabor*rush/100;var subtotal=baseLabor+rushFee+admin;var changeOrderFee=Math.max(minimum,subtotal);var minimumUplift=Math.max(0,minimum-subtotal);var feeHourly=hours>0?changeOrderFee/hours:0;return {changeOrderFee:changeOrderFee,feeHourly:feeHourly,baseLabor:baseLabor,rushFee:rushFee,adminFee:admin,subtotal:subtotal,minimumUplift:minimumUplift};",
+        "results": [
+          {
+            "key": "changeOrderFee",
+            "label": "Change-order fee",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Subtotal raised to the minimum fee if needed"
+          },
+          {
+            "key": "feeHourly",
+            "label": "Effective hourly rate",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Fee divided by extra hours"
+          },
+          {
+            "key": "baseLabor",
+            "label": "Base extra labor",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Extra hours multiplied by your rate"
+          },
+          {
+            "key": "minimumUplift",
+            "label": "Minimum fee uplift",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Extra applied to reach the minimum"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseLabor",
+            "label": "Base extra labor",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "rushFee",
+            "label": "Rush loading",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "adminFee",
+            "label": "Admin fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "subtotal",
+            "label": "Subtotal before minimum",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "minimumUplift",
+            "label": "Minimum fee uplift",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "changeOrderFee",
+            "label": "Change-order fee",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.minimumUplift > 0",
+            "level": "info",
+            "text": "The minimum fee raised this change order. Batching several small requests into one change order can reduce the admin load for both sides."
+          },
+          {
+            "when": "v.rushPct >= 35",
+            "level": "warn",
+            "text": "A rush load of 35% or more should be agreed in writing before the work starts. Confirm the new delivery date in the same message."
+          },
+          {
+            "when": "v.extraHours > 16",
+            "level": "info",
+            "text": "More than 16 extra hours is a substantial scope change. Consider a separate mini-project quote with its own brief and milestone."
+          },
+          {
+            "when": "m.changeOrderFee > 0",
+            "level": "ok",
+            "text": "Send the change order as a short written note with the request, fee, new delivery date and an acceptance line."
+          }
+        ],
+        "copy": {
+          "title": "SCOPERELAY — CHANGE ORDER",
+          "lines": [
+            "Request: {extraHours} extra hours at {hourlyRate}/h · rush loading: {rushPct}% · admin fee: {adminFee}",
+            "Base extra labor: {baseLabor} · rush fee: {rushFee} · subtotal: {subtotal}",
+            "Minimum fee: {minimumFee} · minimum uplift: {minimumUplift}",
+            "Change-order fee: {changeOrderFee} · effective hourly rate: {feeHourly}"
+          ],
+          "footer": "Work starts after written acceptance. The delivery date moves by the agreed amount shown on the change order."
+        }
+      }
+    },
+    {
+      "slug": "utilization-income-planner",
+      "name": "Billable Utilization & Annual Income Planner",
+      "navLabel": "Utilization Planner",
+      "navHint": "Billable hours and take-home",
+      "cardTitle": "Billable Utilization & Annual Income Planner",
+      "cardDescription": "Estimate annual revenue, billable hours, expenses, tax set-aside and after-tax income from your weekly hours and utilization.",
+      "cardCta": "Plan your year",
+      "icon": "chart",
+      "seoTitle": "Freelance Billable Utilization & Annual Income Calculator (Free) | ScopeRelay",
+      "seoDescription": "Free freelance income calculator: enter working hours, billable utilization, working weeks, hourly rate, monthly expenses and tax rate to see annual revenue, billable hours and after-tax income.",
+      "eyebrow": "Free income planning tool",
+      "heroTitle": "Billable Utilization & Annual Income Planner",
+      "heroLead": "See what your week really earns after non-billable time, expenses and tax.",
+      "metaPills": [
+        "No sign-up",
+        "Utilization + tax",
+        "Works on mobile"
+      ],
+      "intro": "A freelancer who works 40 hours a week rarely bills 40 hours. Admin, sales, learning, invoicing and downtime all take a share. This planner uses working hours, billable utilization and working weeks to estimate annual revenue, then subtracts expenses and a tax set-aside to show the income that remains.",
+      "formulaTitle": "How the annual income is calculated",
+      "formulaLead": "Billable utilization turns working hours into billable hours. Revenue is billable hours times rate; expenses and tax reduce what you keep.",
+      "formulas": [
+        {
+          "label": "Weekly billable hours",
+          "code": "Working hours × Billable utilization % ÷ 100",
+          "note": "Utilization is the share of working time that lands on client invoices."
+        },
+        {
+          "label": "Annual billable hours",
+          "code": "Weekly billable hours × Working weeks",
+          "note": "Working weeks should exclude holidays, sick time and slow periods."
+        },
+        {
+          "label": "Annual revenue",
+          "code": "Annual billable hours × Hourly rate",
+          "note": "This assumes the same rate across all billable work."
+        },
+        {
+          "label": "After-tax income",
+          "code": "(Revenue − Annual expenses) × (1 − Tax set-aside % ÷ 100)",
+          "note": "The tax set-aside is a planning reserve, not a tax return."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Weekly billable hours",
+            "40 × 65%",
+            "26 h"
+          ],
+          [
+            "Annual billable hours",
+            "26 × 46 weeks",
+            "1,196 h"
+          ],
+          [
+            "Annual revenue",
+            "1,196 × $95",
+            "$113,620"
+          ],
+          [
+            "Annual expenses",
+            "$2,200 × 12",
+            "$26,400"
+          ],
+          [
+            "Pre-tax profit",
+            "$113,620 − $26,400",
+            "$87,220"
+          ],
+          [
+            "Tax set-aside",
+            "$87,220 × 28%",
+            "$24,421.60"
+          ],
+          [
+            "After-tax income",
+            "$87,220 − $24,421.60",
+            "$62,798.40"
+          ],
+          [
+            "Monthly take-home",
+            "$62,798.40 ÷ 12",
+            "$5,233.20"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan a freelance year around billable time",
+      "steps": [
+        "Enter the hours you actually work in a normal week, not the hours you wish you worked.",
+        "Estimate billable utilization from a recent month. Divide hours on client invoices by total working hours.",
+        "Use working weeks that match reality: 44–48 is common after holidays and slow periods.",
+        "Enter your average hourly rate, or the blended rate you achieve across projects.",
+        "Add monthly business expenses: software, insurance, accounting, equipment, marketing and workspace.",
+        "Choose a tax set-aside and compare the after-tax income with your personal budget. If it falls short, adjust rate, utilization or expenses."
+      ],
+      "notes": [
+        {
+          "heading": "Utilization is the lever most freelancers ignore",
+          "body": "Raising a rate by 10% is one way to earn more. Raising billable utilization from 55% to 65% gives a similar lift without a client conversation. That does not mean filling every hour with client work; it means cutting the admin that does not need your rate. Templates, a clearer brief and a shorter quote process free billable hours."
+        },
+        {
+          "heading": "Tax is not a business expense to ignore",
+          "body": "The tax set-aside is a planning number, not a filing. It keeps a share of profit aside so a strong year does not turn into a cash crunch at tax time. Confirm the percentage with an accountant for your country and entity, then keep it in a separate account."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a realistic billable utilization for a freelancer?",
+          "a": "Many solo freelancers land between 50% and 70% once admin, sales, learning and holidays are counted. A service business with a repeatable product can reach 75–80%. Start with what you actually recorded last month rather than a target."
+        },
+        {
+          "q": "Should I use my highest rate or an average rate?",
+          "a": "Use a realistic average. If you charge $120 for strategy work and $80 for production, a blended rate near the mix you actually sell will give a better annual estimate. You can rerun the planner with different rates for different service lines."
+        },
+        {
+          "q": "Does this replace an accountant or tax filing?",
+          "a": "No. It is a planning calculator for revenue, expenses and a tax reserve. Tax rules depend on your country, entity and deductions. Use the result to set aside money and check your budget, then confirm the real numbers with an accountant."
+        }
+      ],
+      "calc": {
+        "title": "Billable Utilization & Annual Income Planner",
+        "subtitle": "Working hours, billable share, rate and expenses to annual take-home.",
+        "kicker": "Annual income",
+        "note": "Use your real billable utilization from a recent month. 50–70% is common for solo freelancers.",
+        "presets": [
+          {
+            "key": "solo-designer",
+            "label": "Solo designer",
+            "values": {
+              "workingHoursWeek": 40,
+              "billableUtilizationPct": 65,
+              "weeksYear": 46,
+              "hourlyRate": 95,
+              "monthlyExpenses": 2200,
+              "taxPct": 28
+            }
+          },
+          {
+            "key": "consultant",
+            "label": "Consultant",
+            "values": {
+              "workingHoursWeek": 36,
+              "billableUtilizationPct": 55,
+              "weeksYear": 44,
+              "hourlyRate": 140,
+              "monthlyExpenses": 3200,
+              "taxPct": 30
+            }
+          },
+          {
+            "key": "part-time",
+            "label": "Part-time freelance",
+            "values": {
+              "workingHoursWeek": 25,
+              "billableUtilizationPct": 50,
+              "weeksYear": 44,
+              "hourlyRate": 80,
+              "monthlyExpenses": 900,
+              "taxPct": 20
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "workingHoursWeek",
+            "label": "Working hours per week",
+            "type": "number",
+            "default": 40,
+            "min": 1,
+            "max": 80,
+            "step": 1,
+            "unit": "h"
+          },
+          {
+            "key": "billableUtilizationPct",
+            "label": "Billable utilization",
+            "type": "range",
+            "default": 65,
+            "min": 10,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "weeksYear",
+            "label": "Working weeks per year",
+            "type": "number",
+            "default": 46,
+            "min": 20,
+            "max": 52,
+            "step": 1
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Average hourly rate",
+            "type": "number",
+            "default": 95,
+            "min": 0,
+            "step": 5,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "monthlyExpenses",
+            "label": "Monthly business expenses",
+            "type": "number",
+            "default": 2200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "taxPct",
+            "label": "Tax set-aside",
+            "type": "number",
+            "default": 28,
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var working=Math.max(0,Number(v.workingHoursWeek));var util=Math.min(100,Math.max(0,Number(v.billableUtilizationPct)));var weeks=Math.max(1,Number(v.weeksYear));var rate=Math.max(0,Number(v.hourlyRate));var monthlyExpenses=Math.max(0,Number(v.monthlyExpenses));var tax=Math.min(70,Math.max(0,Number(v.taxPct)));var weeklyBillableHours=working*util/100;var billableHours=weeklyBillableHours*weeks;var annualRevenue=billableHours*rate;var annualExpenses=monthlyExpenses*12;var preTaxProfit=annualRevenue-annualExpenses;var taxSetAside=Math.max(0,preTaxProfit)*tax/100;var afterTaxProfit=preTaxProfit-taxSetAside;var effectiveHourly=billableHours>0?afterTaxProfit/billableHours:0;var expensePct=annualRevenue>0?annualExpenses/annualRevenue*100:0;var monthlyTakeHome=afterTaxProfit/12;return {annualRevenue:annualRevenue,billableHours:billableHours,afterTaxProfit:afterTaxProfit,monthlyTakeHome:monthlyTakeHome,weeklyBillableHours:weeklyBillableHours,annualExpenses:annualExpenses,preTaxProfit:preTaxProfit,taxSetAside:taxSetAside,effectiveHourly:effectiveHourly,expensePct:expensePct};",
+        "results": [
+          {
+            "key": "annualRevenue",
+            "label": "Annual revenue",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Billable hours × average rate"
+          },
+          {
+            "key": "billableHours",
+            "label": "Billable hours / year",
+            "format": "integer",
+            "sub": "Weekly billable hours × working weeks"
+          },
+          {
+            "key": "afterTaxProfit",
+            "label": "After-tax income",
+            "format": "currency",
+            "digits": 0,
+            "sub": "After expenses and tax set-aside"
+          },
+          {
+            "key": "monthlyTakeHome",
+            "label": "Monthly take-home",
+            "format": "currency",
+            "digits": 0,
+            "sub": "After-tax income divided by 12"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "weeklyBillableHours",
+            "label": "Weekly billable hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "annualExpenses",
+            "label": "Annual expenses",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "expensePct",
+            "label": "Expenses as share of revenue",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "preTaxProfit",
+            "label": "Pre-tax profit",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "taxSetAside",
+            "label": "Tax set-aside",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "effectiveHourly",
+            "label": "After-tax hourly rate",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.billableUtilizationPct < 50",
+            "level": "info",
+            "text": "Utilization below 50% means more than half of working time is not billed. Look for admin, quoting or sales time that a template or clearer brief could shorten."
+          },
+          {
+            "when": "v.taxPct < 20",
+            "level": "info",
+            "text": "A tax set-aside below 20% may not cover income and self-employment taxes. Confirm the right reserve with an accountant."
+          },
+          {
+            "when": "m.expensePct > 30",
+            "level": "warn",
+            "text": "Business expenses are more than 30% of revenue. Review subscriptions, software and workspace costs before the next quarter."
+          },
+          {
+            "when": "m.afterTaxProfit > 0",
+            "level": "ok",
+            "text": "Keep the tax set-aside in a separate account so a strong revenue month does not become a tax-time shortfall."
+          }
+        ],
+        "copy": {
+          "title": "SCOPERELAY — UTILIZATION & INCOME PLAN",
+          "lines": [
+            "Time: {workingHoursWeek} h/week at {billableUtilizationPct}% billable for {weeksYear} weeks",
+            "Billable hours: {weeklyBillableHours} per week · {billableHours} per year at {hourlyRate}/h",
+            "Annual revenue: {annualRevenue} · expenses: {annualExpenses} ({expensePct} of revenue)",
+            "Pre-tax profit: {preTaxProfit} · tax set-aside: {taxSetAside} · after-tax income: {afterTaxProfit}",
+            "Monthly take-home: {monthlyTakeHome} · after-tax hourly rate: {effectiveHourly}"
+          ],
+          "footer": "Planning estimate only. Confirm tax and expense assumptions with an accountant for your country and entity."
+        }
+      }
+    },
+    {
+      "slug": "handoff-milestone-builder",
+      "name": "Client Milestone & Handoff Schedule Generator",
+      "navLabel": "Milestone Schedule Builder",
+      "navHint": "Phases, reviews and handoff days",
+      "cardTitle": "Client Milestone & Handoff Schedule Generator",
+      "cardDescription": "Build a realistic client schedule from phases, build days, review days, client feedback, revisions and handoff time.",
+      "cardCta": "Build a schedule",
+      "icon": "calendar",
+      "seoTitle": "Client Milestone & Handoff Schedule Generator (Free) | ScopeRelay",
+      "seoDescription": "Free freelance milestone schedule calculator: enter phases, build days, review days, client feedback days, revision rounds, handoff days and buffer to see calendar weeks and milestone count.",
+      "eyebrow": "Free schedule planning tool",
+      "heroTitle": "Client Milestone & Handoff Schedule Generator",
+      "heroLead": "Turn project phases, reviews and handoff into a calendar you can actually commit to.",
+      "metaPills": [
+        "No sign-up",
+        "Reviews + buffer",
+        "Works on mobile"
+      ],
+      "intro": "Freelance schedules usually slip in the same places: feedback takes longer than expected, a revision round reopens the plan and the final handoff gets squeezed into a Friday afternoon. This builder counts build days, review days, client feedback days, revision time and handoff days, then adds a buffer to produce a realistic calendar.",
+      "formulaTitle": "How the milestone schedule is built",
+      "formulaLead": "Each phase has build time plus internal review and client feedback. Revision rounds and final handoff are added before the buffer.",
+      "formulas": [
+        {
+          "label": "Production and review days",
+          "code": "Phases × (Build days + Review days per phase)",
+          "note": "Review time is for your own check before the client sees the work."
+        },
+        {
+          "label": "Client feedback days",
+          "code": "Phases × Client feedback days per phase",
+          "note": "Clients need time to read, consolidate feedback and send one response."
+        },
+        {
+          "label": "Revision and handoff days",
+          "code": "(Revision rounds × Revision days) + Handoff days",
+          "note": "Handoff includes file organization, exports, access transfer and a walkthrough."
+        },
+        {
+          "label": "Buffered calendar",
+          "code": "Ceiling((Raw days) × (1 + Buffer % ÷ 100))",
+          "note": "The buffer absorbs slow approvals, scope clarifications and normal life."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Production days",
+            "4 phases × 4 days",
+            "16 days"
+          ],
+          [
+            "Internal review",
+            "4 phases × 1 day",
+            "4 days"
+          ],
+          [
+            "Client feedback",
+            "4 phases × 2 days",
+            "8 days"
+          ],
+          [
+            "Revision rounds",
+            "1 round × 1 day",
+            "1 day"
+          ],
+          [
+            "Handoff days",
+            "File pack, access, walkthrough",
+            "2 days"
+          ],
+          [
+            "Raw schedule",
+            "16 + 4 + 8 + 1 + 2",
+            "31 days"
+          ],
+          [
+            "Buffer",
+            "31 × 15%",
+            "4.65 days"
+          ],
+          [
+            "Calendar days",
+            "31 + 4.65",
+            "36 days"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a client schedule that survives feedback",
+      "steps": [
+        "List the phases of the project. A brand identity might have four; a website might have five.",
+        "Estimate build days per phase from your quote hours and the hours you can actually work each day.",
+        "Add internal review days and client feedback days. Two feedback days per phase is a practical default for a responsive client.",
+        "Add revision rounds and the days each round needs. Do not hide revisions inside the handoff week.",
+        "Add handoff days for file organization, exports, access transfer and a walkthrough call.",
+        "Apply a buffer and share the dates. A shared schedule with a visible buffer is easier to protect than a silent promise."
+      ],
+      "notes": [
+        {
+          "heading": "A milestone is not complete until approval exists",
+          "body": "Sending a draft is not the same as passing a milestone. A milestone closes when the deliverable exists, the client has reviewed it and the approval is written down. That written approval is what protects both sides when the next phase starts and the definition of done is questioned."
+        },
+        {
+          "heading": "Handoff belongs in the schedule from day one",
+          "body": "Handoff is not a five-minute zip file. It includes source files, exports, access transfer, documentation, a walkthrough and a final approval. Booking those days at the start of the project makes them real and stops the last week from becoming a rushed afterthought."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much buffer should I add to a freelance project schedule?",
+          "a": "A 10–20% buffer is a practical starting range. Use 10% for a repeat client with a clear brief and 20% for a new client, several stakeholders or a project with dependencies. The buffer is not padding; it absorbs slow feedback and normal interruptions."
+        },
+        {
+          "q": "Should client feedback days be included in the schedule?",
+          "a": "Yes. Clients need time to review, consolidate comments and respond. Leaving feedback time out makes the calendar look faster than it is and turns a normal review into a delay. Two business days per phase is a useful default."
+        },
+        {
+          "q": "How many milestones should a project have?",
+          "a": "One milestone per phase plus a final handoff milestone is easy to track and gives both sides a clear approval point. The builder reports milestones as phases plus one. If a phase has two separate deliverables, split it so each has its own approval."
+        }
+      ],
+      "calc": {
+        "title": "Client Milestone & Handoff Schedule Generator",
+        "subtitle": "Phases, build, review, feedback, revisions and handoff to calendar days.",
+        "kicker": "Milestone schedule",
+        "note": "Include client feedback and handoff days. A schedule without them is a wish, not a plan.",
+        "presets": [
+          {
+            "key": "website",
+            "label": "Website project",
+            "values": {
+              "phases": 4,
+              "buildDaysPerPhase": 4,
+              "reviewDaysPerPhase": 1,
+              "clientFeedbackDays": 2,
+              "revisionRounds": 1,
+              "revisionDays": 1,
+              "handoffDays": 2,
+              "bufferPct": 15
+            }
+          },
+          {
+            "key": "brand-sprint",
+            "label": "Brand sprint",
+            "values": {
+              "phases": 3,
+              "buildDaysPerPhase": 3,
+              "reviewDaysPerPhase": 1,
+              "clientFeedbackDays": 1,
+              "revisionRounds": 2,
+              "revisionDays": 1,
+              "handoffDays": 1,
+              "bufferPct": 10
+            }
+          },
+          {
+            "key": "product-launch",
+            "label": "Product launch",
+            "values": {
+              "phases": 5,
+              "buildDaysPerPhase": 3,
+              "reviewDaysPerPhase": 1,
+              "clientFeedbackDays": 1,
+              "revisionRounds": 1,
+              "revisionDays": 1,
+              "handoffDays": 3,
+              "bufferPct": 20
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "phases",
+            "label": "Project phases",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "buildDaysPerPhase",
+            "label": "Build days per phase",
+            "type": "number",
+            "default": 4,
+            "min": 0.5,
+            "max": 60,
+            "step": 0.5,
+            "unit": "days"
+          },
+          {
+            "key": "reviewDaysPerPhase",
+            "label": "Internal review days per phase",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "unit": "days"
+          },
+          {
+            "key": "clientFeedbackDays",
+            "label": "Client feedback days per phase",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 30,
+            "step": 0.5,
+            "unit": "days"
+          },
+          {
+            "key": "revisionRounds",
+            "label": "Revision rounds",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "key": "revisionDays",
+            "label": "Days per revision round",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "unit": "days"
+          },
+          {
+            "key": "handoffDays",
+            "label": "Handoff days",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "unit": "days"
+          },
+          {
+            "key": "bufferPct",
+            "label": "Schedule buffer",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 50,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var phases=Math.max(1,Math.round(Number(v.phases)));var build=Math.max(0,Number(v.buildDaysPerPhase));var review=Math.max(0,Number(v.reviewDaysPerPhase));var feedback=Math.max(0,Number(v.clientFeedbackDays));var revRounds=Math.max(0,Math.round(Number(v.revisionRounds)));var revDays=Math.max(0,Number(v.revisionDays));var handoff=Math.max(0,Number(v.handoffDays));var buffer=Math.max(0,Number(v.bufferPct));var productionDays=phases*build;var reviewDays=phases*review;var feedbackDays=phases*feedback;var revisionDays=revRounds*revDays;var rawDays=productionDays+reviewDays+feedbackDays+revisionDays+handoff;var bufferDays=rawDays*buffer/100;var calendarDays=Math.ceil(rawDays+bufferDays);var calendarWeeks=calendarDays/5;var milestoneCount=phases+1;return {calendarDays:calendarDays,calendarWeeks:calendarWeeks,milestoneCount:milestoneCount,bufferDays:bufferDays,productionDays:productionDays,reviewDays:reviewDays,feedbackDays:feedbackDays,revisionDays:revisionDays,handoffDays:handoff,rawDays:rawDays};",
+        "results": [
+          {
+            "key": "calendarDays",
+            "label": "Calendar days",
+            "format": "integer",
+            "sub": "Raw days plus schedule buffer"
+          },
+          {
+            "key": "calendarWeeks",
+            "label": "Working weeks",
+            "format": "number",
+            "digits": 1,
+            "sub": "Calendar days divided by five"
+          },
+          {
+            "key": "milestoneCount",
+            "label": "Milestones",
+            "format": "integer",
+            "sub": "One per phase plus final handoff"
+          },
+          {
+            "key": "bufferDays",
+            "label": "Buffer days",
+            "format": "number",
+            "digits": 1,
+            "sub": "Time reserved for slow feedback and delays"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "productionDays",
+            "label": "Production days",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "reviewDays",
+            "label": "Internal review days",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "feedbackDays",
+            "label": "Client feedback days",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "revisionDays",
+            "label": "Revision days",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "handoffDays",
+            "label": "Handoff days",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "rawDays",
+            "label": "Raw schedule days",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.calendarWeeks > 12",
+            "level": "info",
+            "text": "A project longer than twelve working weeks needs more than one feedback checkpoint. Add a mid-project approval so the direction does not drift."
+          },
+          {
+            "when": "v.bufferPct < 10",
+            "level": "info",
+            "text": "A buffer below 10% leaves little room for slow client feedback. Try 15% on projects with more than one stakeholder."
+          },
+          {
+            "when": "v.handoffDays < 1",
+            "level": "warn",
+            "text": "No handoff time is reserved. Files, access, documentation and a walkthrough need real hours in the schedule."
+          },
+          {
+            "when": "m.calendarDays > 0",
+            "level": "ok",
+            "text": "Share the milestone dates with the client and mark each one complete only when the approval is in writing."
+          }
+        ],
+        "copy": {
+          "title": "SCOPERELAY — MILESTONE & HANDOFF SCHEDULE",
+          "lines": [
+            "Project: {phases} phases · {buildDaysPerPhase} build days · {reviewDaysPerPhase} review days · {clientFeedbackDays} feedback days per phase",
+            "Production: {productionDays} days · internal review: {reviewDays} days · client feedback: {feedbackDays} days",
+            "Revisions: {revisionRounds} rounds ({revisionDays} days) · handoff: {handoffDays} days · raw schedule: {rawDays} days",
+            "Calendar: {calendarDays} days ({calendarWeeks} working weeks) with a {bufferPct}% buffer ({bufferDays} days)",
+            "Milestones: {milestoneCount} approval points including final handoff"
+          ],
+          "footer": "Share dates after the brief is signed. A milestone closes only when the deliverable and written approval are both present."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "freelance project quote calculator revisions",
+    "scope creep change order template",
+    "freelance client brief template",
+    "design project revision tracker spreadsheet",
+    "freelance utilization calculator",
+    "client handoff checklist template",
+    "freelance scope of work template",
+    "project buffer calculator hourly rate",
+    "freelance income planner billable hours",
+    "change order fee calculator design",
+    "client onboarding workflow template",
+    "freelance project milestone schedule",
+    "revision rounds pricing freelance",
+    "freelance quote spreadsheet template",
+    "creative project handoff checklist"
+  ],
+  "guides": [
+    "freelance-scope-revision-pricing-guide",
+    "client-handoff-milestone-workflow-guide"
+  ]
+}

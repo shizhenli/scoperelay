@@ -1,0 +1,36 @@
+{
+  "slug": "scoperelay",
+  "siteId": "G18-scoperelay",
+  "brandName": "ScopeRelay",
+  "tagline": "Freelance Client Briefs, Scope & Handoff System",
+  "niche": "Independent freelancers managing client briefs, revisions and delivery",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/scoperelay",
+  "ga4MeasurementId": "",
+  "productName": "Freelance Client Workflow Kit",
+  "productShortName": "Client Workflow Kit",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_6rS5tCPGL06D0Z5xjC507Q",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "studio-calm",
+  "heroImage": "/images/scoperelay-hero.jpg",
+  "guideSlugs": [
+    "freelance-scope-revision-pricing-guide",
+    "client-handoff-milestone-workflow-guide"
+  ],
+  "tools": [
+    "/tools/project-quote-buffer/",
+    "/tools/scope-creep-calculator/",
+    "/tools/utilization-income-planner/",
+    "/tools/handoff-milestone-builder/"
+  ],
+  "theme": {
+    "bg": "#F8F7FC",
+    "surface": "#FFFFFF",
+    "ink": "#18181B",
+    "accent": "#5B21B6",
+    "accent_soft": "#EDE9FE",
+    "secondary": "#0F766E"
+  }
+}

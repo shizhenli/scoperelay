@@ -1,0 +1,16 @@
+{
+  "name": "scoperelay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ScopeRelay — modern calculators and offline spreadsheets for Independent freelancers managing client briefs, revisions and delivery.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0"
+  }
+}
